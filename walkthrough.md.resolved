@@ -1,0 +1,37 @@
+# 네트워크 속도 모니터 제작 완료
+
+제안해 주신 요구사항에 맞추어 네트워크 모니터링 프로그램 작성과 제출용 압축 파일 생성이 모두 완료되었습니다.
+
+## 📁 결과물 위치 및 파일 안내
+
+현재 작업 중인 `git.hub` 디렉토리에 제출을 위한 **압축 파일**과 코드가 저장된 폴더가 생성되었습니다.
+
+1. **제출용 압축 파일:** `c:\Users\haepi\OneDrive\git.hub\202644061_주은비(1-B).zip`
+   * 해당 파일 안에 아래 작성된 모든 파일이 들어 있습니다. 바로 제출하시면 됩니다.
+2. **프로젝트 폴더:** `c:\Users\haepi\OneDrive\git.hub\network_monitor\`
+   * **[network_monitor.py](file:///c:/Users/haepi/OneDrive/git.hub/network_monitor/network_monitor.py):** 메인 파이썬 프로그램입니다. 실시간 속도(MB/s) 측정, 프로세스 확인, 속도 로깅 및 matplotlib 시각화 기능이 터미널 메뉴 형식으로 구현되어 있습니다.
+   * **[README.md](file:///c:/Users/haepi/OneDrive/git.hub/network_monitor/README.md):** 깃허브 업로드용 설명서 파일입니다.
+   * **[manual.md](file:///c:/Users/haepi/OneDrive/git.hub/network_monitor/manual.md):** 제출용 프로그램 매뉴얼로, 각 메뉴의 상세 기능과 AI Agent(Antigravity) 활용 내역을 포함하고 있습니다.
+   * **[requirements.txt](file:///c:/Users/haepi/OneDrive/git.hub/network_monitor/requirements.txt):** 실행에 필요한 의존성 라이브러리(`psutil`, `matplotlib`) 명세서입니다.
+
+## 🚀 실행 및 테스트 방법
+
+프로그램이 정상적으로 작동하는지 확인하시려면 아래 명령어를 터미널에서 순서대로 입력하세요.
+
+1. 프로젝트 폴더로 이동:
+```powershell
+cd c:\Users\haepi\OneDrive\git.hub\network_monitor
+```
+
+2. 필수 라이브러리 설치:
+```powershell
+pip install -r requirements.txt
+```
+
+3. 프로그램 실행:
+```powershell
+python network_monitor.py
+```
+
+> [!TIP]
+> 3번 메뉴인 '네트워크 사용 프로세스 목록 확인'의 경우 관리자 권한이 없으면 일부 프로세스의 이름이 보이지 않을 수 있습니다. 모든 프로세스를 확인하려면 터미널(PowerShell 또는 CMD)을 **관리자 권한**으로 실행한 후 테스트해 보세요.
